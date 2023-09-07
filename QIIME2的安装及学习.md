@@ -8,7 +8,7 @@ https://mp.weixin.qq.com/s/0PfA0bqdvrEbo62zPVq4kQ
 conda activate qiime2-2023.2
 如果需要查看目前qiime2的插件（plugin），代码为qiime --help，--为强运行。
 
-1.常用代码：
+**常用代码：**
 创建工作目录：在root里创建名为qiime2-moving-pictures-tutorial的工作目录。
 mkdir qiime2-moving-pictures-tutorial
 进入工作目录：
