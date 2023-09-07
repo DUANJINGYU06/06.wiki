@@ -2,6 +2,7 @@
 对于没有苹果电脑的小白来说，WINDOW11同样可以运行linux来实现QIIME2的运行。具体操作如下：
 首先在设置里的系统更新中，将系统更改为开发者模式，随后如下URL的设定则可完成win系统的QIIME2安装
 https://mp.weixin.qq.com/s/0PfA0bqdvrEbo62zPVq4kQ
+https://docs.qiime2.org/2023.7/install/native/#miniconda
 
 分析数据首先需要运行命令终端：
 在终端中启动qiime2
