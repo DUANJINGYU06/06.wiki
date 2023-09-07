@@ -23,10 +23,10 @@ time qiime tools import \
   --input-path emp-single-end-sequences \
   --output-path emp-single-end-sequences.qza
 
-  # --type EMPsingleEndSequences 格式转换
-  # --input-path 压缩包的存储路径（emp-single-end-sequences） 
-  # --output-path 输出路径， （emp-single-end-sequences.qza）为输出后的文件名。
-  # 在整合之后的qza文件只是初步形成，具体的分类，样本对应还没有完成，因此，我们还需要对这个文件中的信息进行进一步的拆分。
+# --type EMPsingleEndSequences 格式转换
+# --input-path 压缩包的存储路径（emp-single-end-sequences） 
+# --output-path 输出路径， （emp-single-end-sequences.qza）为输出后的文件名。
+# 在整合之后的qza文件只是初步形成，具体的分类，样本对应还没有完成，因此，我们还需要对这个文件中的信息进行进一步的拆分。
 
 **转化后的数据查看：**
 qiime tools peek emp-single-end-sequences.qza
